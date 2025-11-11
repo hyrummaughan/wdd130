@@ -1,0 +1,35 @@
+body {
+    background-color: #AAE5DB;
+    margin: 0px;
+}
+
+#content {
+    max-width: 900px;
+    background-color: gray;
+    margin: auto;
+}
+
+header {
+    background-color: white;
+    text-align: center;
+    height: 50px;
+}
+
+header nav {
+    text-decoration: none;
+}
+
+main {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+ul {
+    display: inline-block;
+}
+
+.container {
+    border: 1px solid black;
+    display: inline-block;
+}

@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Pirata+One&display=swap");
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFC680;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    grid-column: 1/4;
+    font-family: "Pirata One", system-ui;
+}
+
+nav ul {
+    display: flex;
+    background-color: #FFC363;
+    justify-content: space-around;
+}
+
+li {
+    margin: 20px;
+    list-style: none;
+    background-color: #FFC363;
+    padding: 20px;
+    font-family: "Pirata One", system-ui;
+}
+
+img {
+    border-radius: 100%;
+    border: 8px solid#CF8613;
+    display: flex;
+    margin: 20px auto;
+    grid-column: 1/4;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+section {
+    background-color: orange;
+    border-radius: 50%;
+    margin: 30px;
+    text-align: center;
+    padding: 40px;
+}
+
+section h2 {
+    text-align: center;
+    font-family: "Pirata One", system-ui;
+}
+
+footer {
+    text-align: center;
+    background-color: #ED970C;
+    padding: 20px;
+}

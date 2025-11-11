@@ -1,0 +1,50 @@
+body {
+    background: #ffecd7;
+}
+
+h1 {
+    font: Helvetica;
+    color: #FFFFFE;
+}
+
+h2 {
+    color: #91E4FB;
+    font-family: Helvetica;
+}
+
+a {
+    color: #91E4FB;
+    font-family: Helvetica;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+p {
+    color: #FFD783;
+    font-family: Brush Script MT, Nahum Brush Script;
+    font-size: 30px;
+}
+
+.portrait {
+    border: 7px solid #FFFFFE;
+    margin-top: 30px;
+}
+
+.list {
+    text-align: center;
+    color: #FFFFFE;
+    font-family: Helevetica;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.list ul {
+    display: inline-block;
+}
+
+#content {
+    text-align: center;
+    background-color: #008DB1;
+    border: 5px solid #004E63;
+    border-radius: 12%;
+}

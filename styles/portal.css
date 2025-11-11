@@ -1,0 +1,153 @@
+@import url("https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Pirata+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Knewave&family=Pirata+One&display=swap");
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #F0C218, #D9B11E);
+  color: black;
+}
+
+.portal_msg h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-family: "Knewava", system-ui;
+  text-align: center;
+}
+
+.portal_msg p {
+  margin-bottom: 40px;
+  color: black;
+  text-align: center;
+}
+
+.knewave-regular {
+  font-family: "Knewave", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.logo img {
+  float: left;
+  height: 200px;
+  width: 200px;
+  padding: 20px;
+}
+
+.button_main {
+  justify-items: center;
+}
+.portal_links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  width: 80%;
+  max-width: 800px;
+  font-family: "Pirata One", system-ui;
+  font-size: 50px;
+}
+
+.portal_button {
+  background-color: #415a77;
+  border: none;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+  text-decoration: none;
+  font-size: 25px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.portal_button:hover {
+  background-color: #778da9;
+  transform: scale(1.05);
+}
+
+.about_me {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  justify-items: center;   
+}
+
+.about_me img {
+  grid-column: 1/2;
+  height: 300px;
+  width: 400px;
+  border-radius: 20%;
+  border:10px solid#415a77;
+}
+
+.about_me p {
+  grid-column: 2/3;
+  color: black;
+  background-color: #DEAD02;
+  padding: 20px;
+}
+
+form {
+  grid-column: 3/4;
+  grid-row: 2;
+}
+table {
+  grid-column: 3/4;
+  
+} 
+tr, th, td {
+  border: 5px solid black;
+  padding: 5px;
+  text-align: left;
+}
+
+td {
+  background-color: #DEAD02;
+}
+th {
+  background-color: #D9AE00;
+}
+.example {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+  width: 100%;
+  margin-top: 100px;
+}
+
+.example img {
+  border-radius: 10%;
+  border: 5px solid #415a77;
+}
+
+.example img:hover {
+  border: 5px solid #778da9;
+  transform: scale(1.25);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.mc1 img{
+  grid-column: 1/3;
+  grid-row: 3;
+  height: 100%;
+  width: 100%;
+}
+
+.mc2 img{
+  grid-column: 2/3;
+   grid-row: 3;
+  height: 100%;
+  width: 100%;
+}
+
+.mc_ocean img {
+  grid-column: 3/3;
+   grid-row: 3;
+  height: 100%;
+  width: 100%;
+}
+
+footer {
+  background-color: #D9AE00;
+  width: 100%;
+  height: 100px;
+}
